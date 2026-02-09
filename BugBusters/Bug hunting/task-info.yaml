@@ -1,0 +1,35 @@
+type: edu
+files:
+  - name: src/memorizingtool/BooleanMemorize.java
+    visible: true
+    learner_created: false
+  - name: src/memorizingtool/FileProcessor.java
+    visible: true
+    learner_created: false
+  - name: src/memorizingtool/Memory.java
+    visible: true
+    learner_created: false
+  - name: src/memorizingtool/NumberMemorize.java
+    visible: true
+    learner_created: false
+  - name: src/memorizingtool/WordMemorize.java
+    visible: true
+    learner_created: false
+  - name: test/BehaviourTests.java
+    learner_created: false
+  - name: test/BugTests.java
+    learner_created: false
+  - name: test/Consts.java
+    learner_created: false
+  - name: result.txt
+    visible: true
+    learner_created: true
+  - name: data.txt
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/369/stages/2185/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 09 Feb 2026 14:51:19 UTC"
+record: 2

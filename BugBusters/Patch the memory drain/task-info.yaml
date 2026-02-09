@@ -1,0 +1,66 @@
+type: edu
+files:
+  - name: src/memorizingtool/BooleanMemorize.java
+    visible: true
+    learner_created: false
+  - name: src/memorizingtool/FileProcessor.java
+    visible: true
+    learner_created: false
+  - name: src/memorizingtool/Memory.java
+    visible: true
+    learner_created: false
+  - name: src/memorizingtool/NumberMemorize.java
+    visible: true
+    learner_created: false
+  - name: src/memorizingtool/WordMemorize.java
+    visible: true
+    learner_created: false
+  - name: test/BehaviourTests.java
+    learner_created: false
+  - name: test/BugTests.java
+    learner_created: false
+  - name: test/Consts.java
+    learner_created: false
+  - name: test/ExceptionsTests.java
+    learner_created: false
+  - name: test/MemoryTests.java
+    learner_created: false
+  - name: src/memorizingtool/FileReaderInteger.class
+    visible: true
+    learner_created: true
+  - name: src/memorizingtool/FileWriterBoolean.class
+    visible: true
+    learner_created: true
+  - name: src/memorizingtool/WordMemorize.class
+    visible: true
+    learner_created: true
+  - name: src/memorizingtool/Memory.class
+    visible: true
+    learner_created: true
+  - name: result.txt
+    visible: true
+    learner_created: true
+  - name: src/memorizingtool/FileWriterInteger.class
+    visible: true
+    learner_created: true
+  - name: src/memorizingtool/FileReaderBoolean.class
+    visible: true
+    learner_created: true
+  - name: src/memorizingtool/FileReaderWords.class
+    visible: true
+    learner_created: true
+  - name: src/memorizingtool/FileWriterWords.class
+    visible: true
+    learner_created: true
+  - name: data.txt
+    visible: true
+    learner_created: true
+  - name: src/memorizingtool/BooleanMemorize.class
+    visible: true
+    learner_created: true
+  - name: src/memorizingtool/NumberMemorize.class
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/369/stages/2187/implement#comment
+status: Unchecked
+record: -1
