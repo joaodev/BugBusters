@@ -22,10 +22,10 @@ import java.util.regex.PatternSyntaxException;
  * With the WordMemorize class in our toolkit, we can confidently keep track of important words and manipulate them as needed.
  */
 public class WordMemorize {
-    static ArrayList<String> list = new ArrayList<>();
+    private ArrayList<String> list = new ArrayList<>();
     boolean finished = false;
-    static List<Object> args = new ArrayList<>();
-    static Map<String, Class<?>[]> commands;
+    private List<Object> args = new ArrayList<>();
+    private Map<String, Class<?>[]> commands;
 
     public WordMemorize() {
         list.clear();
@@ -176,7 +176,11 @@ public class WordMemorize {
     }
 
     void menu() {
+        list.clear();
+        args.clear();
+        commands.clear();
         this.finished = true;
+        System.gc();
     }
 
     void add(String element) {

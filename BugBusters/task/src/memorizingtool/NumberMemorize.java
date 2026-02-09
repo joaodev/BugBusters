@@ -18,10 +18,10 @@ import java.util.*;
  * It's like having a virtual assistant dedicated solely to keeping our numbers safe and accessible.
  */
 public class NumberMemorize {
-    static ArrayList<Integer> list = new ArrayList<>();
+    private ArrayList<Integer> list = new ArrayList<>();
     boolean finished = false;
-    static List<Object> args = new ArrayList<>();
-    static Map<String, Class<?>[]> commands;
+    private List<Object> args = new ArrayList<>();
+    private Map<String, Class<?>[]> commands;
     // that the mysterious key belonged to. She spent days poring over books in the village library, searching...
 
     public NumberMemorize() {
@@ -168,7 +168,11 @@ public class NumberMemorize {
     }
     // One evening, while deep in her research, Lily stumbled upon an ancient map hidden...
     void menu() {
+        list.clear();
+        args.clear();
+        commands.clear();
         this.finished = true;
+        System.gc();
     }
 
     void add(int element) {

@@ -1,5 +1,6 @@
 package memorizingtool; // Chapter 2
 
+import java.io.BufferedReader;
 import java.io.FileWriter;
 import java.io.IOException;
 import java.io.PrintWriter;
@@ -7,7 +8,6 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Paths;
 import java.util.ArrayList;
-import java.util.List;
 // One sunny morning, as Lily strolled by the village square, she noticed a...
 
 /**
@@ -18,17 +18,14 @@ import java.util.List;
  * It simplifies the process of reading, writing, and managing files, allowing us to focus on the actual logic of our programs.
  */
 class FileReaderInteger {
-    private ArrayList<Integer> list = new ArrayList<>();
-
     public ArrayList<Integer> read(String fileName) throws IOException {
-        list.clear();
-
-        List<String> lines = Files.readAllLines(Paths.get(fileName), StandardCharsets.UTF_8);
-
-        for (String s : lines) {
-            list.add(Integer.parseInt(s));
+        ArrayList<Integer> list = new ArrayList<>();
+        try (BufferedReader reader = Files.newBufferedReader(Paths.get(fileName), StandardCharsets.UTF_8)) {
+            String line;
+            while ((line = reader.readLine()) != null) {
+                list.add(Integer.parseInt(line));
+            }
         }
-
         return list;
     }
 }
@@ -46,12 +43,14 @@ class FileWriterInteger {
 }
 
 class FileReaderWords {
-    private ArrayList<String> list = new ArrayList<>();
-
     public ArrayList<String> read(String fileName) throws IOException {
-        list.clear();
-        List<String> lines = Files.readAllLines(Paths.get(fileName), StandardCharsets.UTF_8);
-        list.addAll(lines);
+        ArrayList<String> list = new ArrayList<>();
+        try (BufferedReader reader = Files.newBufferedReader(Paths.get(fileName), StandardCharsets.UTF_8)) {
+            String line;
+            while ((line = reader.readLine()) != null) {
+                list.add(line);
+            }
+        }
         return list;
     }
 }
@@ -69,13 +68,13 @@ class FileWriterWords {
 
 // approached the bushes and discovered a beautifully crafted silver key. The key...
 class FileReaderBoolean {
-    private ArrayList<Boolean> list = new ArrayList<>();
-
     public ArrayList<Boolean> read(String fileName) throws IOException {
-        list.clear();
-        List<String> lines = Files.readAllLines(Paths.get(fileName), StandardCharsets.UTF_8);
-        for (String s : lines) {
-            list.add(Boolean.parseBoolean(s));
+        ArrayList<Boolean> list = new ArrayList<>();
+        try (BufferedReader reader = Files.newBufferedReader(Paths.get(fileName), StandardCharsets.UTF_8)) {
+            String line;
+            while ((line = reader.readLine()) != null) {
+                list.add(Boolean.parseBoolean(line));
+            }
         }
         return list;
     }

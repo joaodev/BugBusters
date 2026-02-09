@@ -3270,6 +3270,9 @@
 Random element: false
 Perform action:
 > /getRandom
+Random element: false
+Perform action:
+> /getRandom
 Random element: true
 Perform action:
 > /getRandom
@@ -3279,7 +3282,7 @@
 Random element: false
 Perform action:
 > /getRandom
-Random element: false
+Random element: true
 Perform action:
 > /getRandom
 Random element: true
@@ -3307,12 +3310,6 @@
 Element 2 added
 Perform action:
 > /getRandom
-Random element: 2
-Perform action:
-> /getRandom
-Random element: 2
-Perform action:
-> /getRandom
 Random element: 1
 Perform action:
 > /getRandom
@@ -3338,37 +3335,16 @@
 Element 4 added
 Perform action:
 > /getRandom
-Random element: 4
+Random element: 5
 Perform action:
 > /getRandom
 Random element: 3
 Perform action:
 > /getRandom
-Random element: 4
-Perform action:
-> /getRandom
-Random element: 4
-Perform action:
-> /getRandom
 Random element: 5
 Perform action:
 > /getRandom
-Random element: 5
-Perform action:
-> /getRandom
-Random element: 4
-Perform action:
-> /getRandom
-Random element: 4
-Perform action:
-> /getRandom
-Random element: 5
-Perform action:
-> /getRandom
-Random element: 4
-Perform action:
-> /getRandom
-Random element: 5
+Random element: 3
 Perform action:
 > /getRandom
 Random element: 3
@@ -3399,10 +3375,16 @@
 Element 9 added
 Perform action:
 > /getRandom
-Random element: 9
+Random element: 8
+Perform action:
+> /getRandom
+Random element: 8
 Perform action:
 > /getRandom
 Random element: 7
+Perform action:
+> /getRandom
+Random element: 6
 Perform action:
 > /getRandom
 Random element: 8
@@ -3414,13 +3396,10 @@
 Random element: 9
 Perform action:
 > /getRandom
+Random element: 7
+Perform action:
+> /getRandom
 Random element: 6
-Perform action:
-> /getRandom
-Random element: 7
-Perform action:
-> /getRandom
-Random element: 7
 Perform action:
 > /getRandom
 Random element: 9
@@ -3470,12 +3449,6 @@
 Random element: world
 Perform action:
 > /getRandom
-Random element: world
-Perform action:
-> /getRandom
-Random element: world
-Perform action:
-> /getRandom
 Random element: The
 Perform action:
 > /getRandom
@@ -3485,13 +3458,22 @@
 Random element: world
 Perform action:
 > /getRandom
-Random element: world
+Random element: The
+Perform action:
+> /getRandom
+Random element: Around
 Perform action:
 > /getRandom
 Random element: world
 Perform action:
 > /getRandom
 Random element: Around
+Perform action:
+> /getRandom
+Random element: world
+Perform action:
+> /getRandom
+Random element: world
 Perform action:
 > /getRandom
 Random element: The
@@ -3522,57 +3504,6 @@
 Element Words added
 Perform action:
 > /getRandom
-Random element: interesting
-Perform action:
-> /getRandom
-Random element: Very
-Perform action:
-> /getRandom
-Random element: Very
-Perform action:
-> /getRandom
-Random element: Words
-Perform action:
-> /getRandom
-Random element: Very
-Perform action:
-> /getRandom
-Random element: Four
-Perform action:
-> /getRandom
-Random element: Four
-Perform action:
-> /getRandom
-Random element: Words
-Perform action:
-> /getRandom
-Random element: Words
-Perform action:
-> /getRandom
-Random element: Very
-Perform action:
-> /getRandom
-Random element: Very
-Perform action:
-> /getRandom
-Random element: Four
-Perform action:
-> /getRandom
-Random element: Very
-Perform action:
-> /getRandom
-Random element: Very
-Perform action:
-> /getRandom
-Random element: Words
-Perform action:
-> /getRandom
-Random element: Four
-Perform action:
-> /getRandom
-Random element: Very
-Perform action:
-> /getRandom
 Random element: Very
 Perform action:
 > /getRandom
@@ -3580,6 +3511,117 @@
 Perform action:
 > /getRandom
 Random element: interesting
+Perform action:
+> /getRandom
+Random element: Four
+Perform action:
+> /getRandom
+Random element: interesting
+Perform action:
+> /getRandom
+Random element: Words
+Perform action:
+> /getRandom
+Random element: interesting
+Perform action:
+> /getRandom
+Random element: interesting
+Perform action:
+> /getRandom
+Random element: Words
+Perform action:
+> /getRandom
+Random element: Four
+Perform action:
+> /getRandom
+Random element: Words
+Perform action:
+> /getRandom
+Random element: interesting
+Perform action:
+> /getRandom
+Random element: Words
+Perform action:
+> /getRandom
+Random element: Four
+Perform action:
+> /getRandom
+Random element: Words
+Perform action:
+> /getRandom
+Random element: Words
+Perform action:
+> /getRandom
+Random element: Words
+Perform action:
+> /getRandom
+Random element: interesting
+Perform action:
+> /getRandom
+Random element: interesting
+Perform action:
+> /getRandom
+Random element: Four
+Perform action:
+> /getRandom
+Random element: interesting
+Perform action:
+> /getRandom
+Random element: Very
+Perform action:
+> /getRandom
+Random element: Four
+Perform action:
+> /getRandom
+Random element: Four
+Perform action:
+> /getRandom
+Random element: Four
+Perform action:
+> /getRandom
+Random element: Very
+Perform action:
+> /getRandom
+Random element: Four
+Perform action:
+> /getRandom
+Random element: Words
+Perform action:
+> /getRandom
+Random element: Very
+Perform action:
+> /getRandom
+Random element: interesting
+Perform action:
+> /getRandom
+Random element: interesting
+Perform action:
+> /getRandom
+Random element: Very
+Perform action:
+> /getRandom
+Random element: interesting
+Perform action:
+> /getRandom
+Random element: Very
+Perform action:
+> /getRandom
+Random element: interesting
+Perform action:
+> /getRandom
+Random element: interesting
+Perform action:
+> /getRandom
+Random element: Four
+Perform action:
+> /getRandom
+Random element: Very
+Perform action:
+> /getRandom
+Random element: Very
+Perform action:
+> /getRandom
+Random element: Four
 Perform action:
 > /getRandom
 Random element: Words
@@ -8438,3 +8480,147 @@
 
 undefined
 Perform action:
+[1;31m
+Start test 1 (149)[0m
+Welcome to Data Memory!
+Possible actions:
+1. Memorize booleans
+2. Memorize numbers
+3. Memorize words
+0. Quit
+> 1
+Perform action:
+> /readFile booleans.txt
+Data imported: 1500000
+Perform action:
+> /size
+Amount of elements: 1500000
+Perform action:
+> /count false
+Amount of false: 750000
+Perform action:
+> /readFile booleans.txt
+Data imported: 1500000
+Perform action:
+> /size
+Amount of elements: 3000000
+Perform action:
+> /count false
+Amount of false: 1500000
+Perform action:
+> /readFile booleans.txt
+Data imported: 1500000
+Perform action:
+> /size
+Amount of elements: 4500000
+Perform action:
+> /count false
+Amount of false: 2250000
+Perform action:
+> /readFile booleans.txt
+Data imported: 1500000
+Perform action:
+> /size
+Amount of elements: 6000000
+Perform action:
+> /count false
+Amount of false: 3000000
+Perform action:
+> /menu
+Welcome to Data Memory!
+Possible actions:
+1. Memorize booleans
+2. Memorize numbers
+3. Memorize words
+0. Quit
+> 2
+Perform action:
+> /readFile numbers.txt
+Data imported: 1500000
+Perform action:
+> /size
+Amount of elements: 1500000
+Perform action:
+> /count 2147483647
+Amount of 2147483647: 1500000
+Perform action:
+> /readFile numbers.txt
+Data imported: 1500000
+Perform action:
+> /size
+Amount of elements: 3000000
+Perform action:
+> /count 2147483647
+Amount of 2147483647: 3000000
+Perform action:
+> /readFile numbers.txt
+Data imported: 1500000
+Perform action:
+> /size
+Amount of elements: 4500000
+Perform action:
+> /count 2147483647
+Amount of 2147483647: 4500000
+Perform action:
+> /readFile numbers.txt
+Data imported: 1500000
+Perform action:
+> /size
+Amount of elements: 6000000
+Perform action:
+> /count 2147483647
+Amount of 2147483647: 6000000
+Perform action:
+> /menu
+Welcome to Data Memory!
+Possible actions:
+1. Memorize booleans
+2. Memorize numbers
+3. Memorize words
+0. Quit
+> 3
+Perform action:
+> /readFile words.txt
+Data imported: 1500000
+Perform action:
+> /size
+Amount of elements: 1500000
+Perform action:
+> /count CakeIsALie
+Amount of CakeIsALie: 1500000
+Perform action:
+> /readFile words.txt
+Data imported: 1500000
+Perform action:
+> /size
+Amount of elements: 3000000
+Perform action:
+> /count CakeIsALie
+Amount of CakeIsALie: 3000000
+Perform action:
+> /readFile words.txt
+Data imported: 1500000
+Perform action:
+> /size
+Amount of elements: 4500000
+Perform action:
+> /count CakeIsALie
+Amount of CakeIsALie: 4500000
+Perform action:
+> /readFile words.txt
+Data imported: 1500000
+Perform action:
+> /size
+Amount of elements: 6000000
+Perform action:
+> /count CakeIsALie
+Amount of CakeIsALie: 6000000
+Perform action:
+> /menu
+Welcome to Data Memory!
+Possible actions:
+1. Memorize booleans
+2. Memorize numbers
+3. Memorize words
+0. Quit
+> 0

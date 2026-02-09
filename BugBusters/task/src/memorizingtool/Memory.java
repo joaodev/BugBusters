@@ -25,12 +25,15 @@ class Memory {
             switch (choice) {
                 case "1":
                     new BooleanMemorize().Run();
+                    System.gc();
                     break;
                 case "2":
                     new NumberMemorize().Run();
+                    System.gc();
                     break;
                 case "3":
                     new WordMemorize().Run();
+                    System.gc();
                     break;
                 case "0":
                     return;

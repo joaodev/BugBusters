@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="BehaviourTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-02-09T16:08:17.353Z" hostname="mordor" time="0.498">
+<testsuite name="BehaviourTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-02-09T16:19:08.303Z" hostname="mordor" time="0.697">
   <properties/>
-  <testcase name="start" classname="BehaviourTests" time="0.498"/>
+  <testcase name="start" classname="BehaviourTests" time="0.697"/>
   <system-out><![CDATA[?[1;31m
 Start test 1?[0m
 Welcome to Data Memory!

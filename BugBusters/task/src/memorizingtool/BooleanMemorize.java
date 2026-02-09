@@ -15,10 +15,10 @@ import java.util.*;
  * We can now rely on the trustworthy BooleanMemorize class to keep our Booleans intact. I can't wait to use it in my next project!
  */
 public class BooleanMemorize {
-    static ArrayList<Boolean> list = new ArrayList<>();
+    private ArrayList<Boolean> list = new ArrayList<>();
     boolean finished = false;
-    static List<Object> args = new ArrayList<>();
-    static Map<String, Class<?>[]> commands;
+    private List<Object> args = new ArrayList<>();
+    private Map<String, Class<?>[]> commands;
     // Once upon a time in a small village nestled between rolling hills, there lived...
 
     public BooleanMemorize() {
@@ -183,7 +183,11 @@ public class BooleanMemorize {
     }
 
     void menu() {
+        list.clear();
+        args.clear();
+        commands.clear();
         this.finished = true;
+        System.gc();
     }
 
     void add(Boolean element) {
